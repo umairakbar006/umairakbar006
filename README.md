@@ -27,6 +27,11 @@ A dedicated IT graduate from Pakistan with a strong passion for building high-pe
 #### 📰 Global News App
 *A real-time news application integrated with REST APIs.*
 - **Tech:** Flutter, API Integration, Provider.
+ 
+#### My Notes 
+*A notes app (Like google keep) integrated with Sqlite*
+- **Tech:** Flutter, sqlite.
+  
 
 
 ---
