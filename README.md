@@ -18,7 +18,7 @@ A dedicated IT graduate from Pakistan with a strong passion for building high-pe
 ### 📈 Current Learning Path
 - 🏗 **Clean Architecture:** Learning to write scalable and maintainable code.
 - 🤖 **AI/ML Integration:** Exploring how to bring machine learning into mobile apps.
-- 🎯 **Advanced State Management:** Deepening knowledge in GetX and Bloc.
+- 🎯 **Advanced State Management:** Deepening knowledge in GetX.
 
 ---
 
